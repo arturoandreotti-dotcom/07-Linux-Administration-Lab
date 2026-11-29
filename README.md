@@ -17,7 +17,7 @@ The project follows a structured approach based on realistic system administrati
 | Guest OS | Ubuntu Server 24.04 LTS |
 | Virtual Machine | Linux01 |
 | CPU | 2 vCPUs |
-| RAM | 4 GB |
+| RAM | 3 GB |
 | Storage | 40 GB dynamically allocated |
 | Networking | NAT and Host-only |
 | Shell | Bash |
@@ -41,7 +41,7 @@ The project follows a structured approach based on realistic system administrati
 
 | Lab | Topic | Status |
 |---|---|---|
-| [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | In Progress |
+| [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | Completed |
 | 01 - Linux Fundamentals | Filesystem hierarchy and terminal navigation | Planned |
 | 02 - File and Directory Management | File operations and text processing | Planned |
 | 03 - Users, Groups and Permissions | Identity and access management | Planned |
