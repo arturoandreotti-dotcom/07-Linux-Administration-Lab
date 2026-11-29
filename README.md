@@ -1,2 +1,72 @@
-# 07-Linux-Administration-Lab
-Hands-on Linux system administration lab covering server configuration, networking, security, troubleshooting and Bash automation.
+# Linux Administration Lab
+
+## Overview
+
+This project provides hands-on experience with Linux system administration in a virtualized infrastructure environment.
+
+The objective is to develop practical skills in Linux server configuration, management, networking, security, troubleshooting, and administrative automation.
+
+The project follows a structured approach based on realistic system administration tasks and professional documentation practices.
+
+## Environment
+
+| Component | Configuration |
+|---|---|
+| Host OS | Windows 11 Home |
+| Hypervisor | Oracle VirtualBox |
+| Guest OS | Ubuntu Server 24.04 LTS |
+| Virtual Machine | Linux01 |
+| CPU | 2 vCPUs |
+| RAM | 3 GB |
+| Storage | 40 GB dynamically allocated |
+| Networking | NAT and Host-only |
+| Shell | Bash |
+
+## Learning Objectives
+
+- Install and configure a Linux server.
+- Understand the Linux filesystem hierarchy.
+- Develop command-line administration skills.
+- Manage files, directories, users, groups, and permissions.
+- Manage software packages and system updates.
+- Monitor processes and system resources.
+- Configure and troubleshoot systemd services.
+- Configure Linux networking and remote access.
+- Manage storage devices and filesystems.
+- Analyze system logs and troubleshoot failures.
+- Automate administrative tasks using Bash.
+- Apply basic Linux security and maintenance practices.
+
+## Project Labs
+
+| Lab | Topic | Status |
+|---|---|---|
+| [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | Completed |
+| 01 - Linux Fundamentals | Filesystem hierarchy and terminal navigation | Planned |
+| 02 - File and Directory Management | File operations and text processing | Planned |
+| 03 - Users, Groups and Permissions | Identity and access management | Planned |
+| 04 - Package Management | APT, repositories and updates | Planned |
+| 05 - Processes and Resource Management | Process control and resource monitoring | Planned |
+| 06 - Services and Systemd | Service administration | Planned |
+| 07 - Linux Networking | Network configuration and troubleshooting | Planned |
+| 08 - SSH and Remote Administration | Secure remote access | Planned |
+| 09 - Storage and Filesystems | Partitioning, mounting and LVM | Planned |
+| 10 - Logs and Troubleshooting | System diagnostics and issue resolution | Planned |
+| 11 - Bash Automation | Administrative scripting | Planned |
+| 12 - Security and Final Challenge | Hardening and integrated administration | Planned |
+
+## Methodology
+
+Learn → Build → Test → Document → GitHub
+
+Each lab includes practical configuration, functional validation, troubleshooting where applicable, and technical documentation.
+
+Git feature branches and pull requests are used to maintain a structured development workflow.
+
+## Project Status
+
+In Progress
+
+## Portfolio
+
+Project 07 of a structured IT infrastructure portfolio focused on system administration, networking, cloud infrastructure, and DevOps.

@@ -1,0 +1,36 @@
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.vbox-prev
+*.sav
+*.ova
+*.ovf
+
+# Installation media
+*.iso
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
