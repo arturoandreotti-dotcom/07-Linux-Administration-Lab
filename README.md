@@ -42,7 +42,7 @@ The project follows a structured approach based on realistic system administrati
 | Lab | Topic | Status |
 |---|---|---|
 | [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | Completed |
-| 01 - Linux Fundamentals | Filesystem hierarchy and terminal navigation | Planned |
+| [01 - Linux Fundamentals](labs/01-linux-fundamentals/README.md) | Filesystem hierarchy and terminal navigation | Completed |
 | 02 - File and Directory Management | File operations and text processing | Planned |
 | 03 - Users, Groups and Permissions | Identity and access management | Planned |
 | 04 - Package Management | APT, repositories and updates | Planned |
