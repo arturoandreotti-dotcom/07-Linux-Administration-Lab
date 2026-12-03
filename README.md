@@ -43,7 +43,7 @@ The project follows a structured approach based on realistic system administrati
 |---|---|---|
 | [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | Completed |
 | [01 - Linux Fundamentals](labs/01-linux-fundamentals/README.md) | Filesystem hierarchy and terminal navigation | Completed |
-| 02 - File and Directory Management | File operations and text processing | Planned |
+| [02 - File and Directory Management](labs/02-file-directory-management/README.md) | File operations and text processing | Completed |
 | 03 - Users, Groups and Permissions | Identity and access management | Planned |
 | 04 - Package Management | APT, repositories and updates | Planned |
 | 05 - Processes and Resource Management | Process control and resource monitoring | Planned |
@@ -65,7 +65,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-In Progress
+**In Progress — 3 of 13 labs completed (23.1%)**
 
 ## Portfolio
 
