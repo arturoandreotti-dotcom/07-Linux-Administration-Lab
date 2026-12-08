@@ -367,6 +367,7 @@ A 15-question practical and theoretical assessment was completed.
 - Suppressing errors does not resolve their underlying causes.
 - Consult command documentation instead of guessing unfamiliar options.
 
+
 ## Status
 
 **Completed**
@@ -376,5 +377,7 @@ The next lab focuses on Linux users, groups, ownership, and permissions.
 ---
 
 Previous: [Lab 01 — Linux and Terminal Fundamentals](../01-linux-fundamentals/README.md)
+
+Next: [Lab 03 — Users, Groups and Permissions](../03-users-groups-permissions/README.md)
 
 [Back to Project Overview](../../README.md)

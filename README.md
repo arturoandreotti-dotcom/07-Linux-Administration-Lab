@@ -1,3 +1,4 @@
+
 # Linux Administration Lab
 
 ## Overview
@@ -44,7 +45,7 @@ The project follows a structured approach based on realistic system administrati
 | [00 - Environment Setup](labs/00-environment-setup/README.md) | Virtualization and initial server deployment | Completed |
 | [01 - Linux Fundamentals](labs/01-linux-fundamentals/README.md) | Filesystem hierarchy and terminal navigation | Completed |
 | [02 - File and Directory Management](labs/02-file-directory-management/README.md) | File operations and text processing | Completed |
-| 03 - Users, Groups and Permissions | Identity and access management | Planned |
+| [03 - Users, Groups and Permissions](labs/03-users-groups-permissions/README.md) | Identity management, account lifecycle, access control and security troubleshooting | Completed |
 | 04 - Package Management | APT, repositories and updates | Planned |
 | 05 - Processes and Resource Management | Process control and resource monitoring | Planned |
 | 06 - Services and Systemd | Service administration | Planned |
@@ -61,11 +62,13 @@ Learn → Build → Test → Document → GitHub
 
 Each lab includes practical configuration, functional validation, troubleshooting where applicable, and technical documentation.
 
+Practical and theoretical assessments are used to evaluate independent administration, troubleshooting, conceptual understanding, and configuration verification.
+
 Git feature branches and pull requests are used to maintain a structured development workflow.
 
 ## Project Status
 
-**In Progress — 3 of 13 labs completed (23.1%)**
+**In Progress — 4 of 13 labs completed (30.8%)**
 
 ## Portfolio
 
