@@ -46,7 +46,7 @@ The project follows a structured approach based on realistic system administrati
 | [01 - Linux Fundamentals](labs/01-linux-fundamentals/README.md) | Filesystem hierarchy and terminal navigation | Completed |
 | [02 - File and Directory Management](labs/02-file-directory-management/README.md) | File operations and text processing | Completed |
 | [03 - Users, Groups and Permissions](labs/03-users-groups-permissions/README.md) | Identity management, account lifecycle, access control and security troubleshooting | Completed |
-| 04 - Package Management | APT, repositories and updates | Planned |
+| [04 - Package Management](labs/04-package-management/README.md) | Software administration, dependency troubleshooting and system maintenance | Completed |
 | 05 - Processes and Resource Management | Process control and resource monitoring | Planned |
 | 06 - Services and Systemd | Service administration | Planned |
 | 07 - Linux Networking | Network configuration and troubleshooting | Planned |
@@ -68,7 +68,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-**In Progress — 4 of 13 labs completed (30.8%)**
+**In Progress — 5 of 13 labs completed (38.5%)**
 
 ## Portfolio
 

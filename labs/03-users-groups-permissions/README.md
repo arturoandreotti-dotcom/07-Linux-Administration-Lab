@@ -1207,8 +1207,6 @@ automation, and security.
 
 ## Navigation
 
-
-## Navigation
-
 - [Previous Lab - File and Directory Management](../02-file-directory-management/README.md)
+- [Next Lab - Package Management](../04-package-management/README.md)
 - [Project Overview](../../README.md)
