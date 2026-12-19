@@ -566,3 +566,4 @@ system services, automation, and infrastructure maintenance.
 
 - [Previous Lab - Users, Groups and Permissions](../03-users-groups-permissions/README.md)
 - [Project Overview](../../README.md)
+- [Next Lab - Processes and Resource Management](../05-processes-resource-management/README.md)
