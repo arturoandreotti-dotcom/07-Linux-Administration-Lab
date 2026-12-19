@@ -47,7 +47,7 @@ The project follows a structured approach based on realistic system administrati
 | [02 - File and Directory Management](labs/02-file-directory-management/README.md) | File operations and text processing | Completed |
 | [03 - Users, Groups and Permissions](labs/03-users-groups-permissions/README.md) | Identity management, account lifecycle, access control and security troubleshooting | Completed |
 | [04 - Package Management](labs/04-package-management/README.md) | Software administration, dependency troubleshooting and system maintenance | Completed |
-| 05 - Processes and Resource Management | Process control and resource monitoring | Planned |
+| [05 - Processes and Resource Management](labs/05-processes-resource-management/README.md) | Process administration, scheduling and resource monitoring | Completed |
 | 06 - Services and Systemd | Service administration | Planned |
 | 07 - Linux Networking | Network configuration and troubleshooting | Planned |
 | 08 - SSH and Remote Administration | Secure remote access | Planned |
@@ -68,7 +68,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-**In Progress — 5 of 13 labs completed (38.5%)**
+**In Progress — 6 of 13 labs completed (46.2%)**
 
 ## Portfolio
 
