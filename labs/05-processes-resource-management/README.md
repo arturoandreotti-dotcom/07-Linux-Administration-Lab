@@ -314,4 +314,5 @@ The exercises demonstrated the importance of verifying process identities, selec
 ## Navigation
 
 - [Previous Lab - Package Management](../04-package-management/README.md)
+- [Next Lab - Services and Systemd](../06-services-systemd/README.md)
 - [Project Overview](../../README.md)
