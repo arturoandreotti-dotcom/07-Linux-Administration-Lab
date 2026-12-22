@@ -459,4 +459,5 @@ The custom service demonstrated the relationship between process ownership, leas
 ## Navigation
 
 - [Previous Lab - Processes and Resource Management](../05-processes-resource-management/README.md)
+- [Next Lab - Linux Networking](../07-linux-networking/README.md)
 - [Project Overview](../../README.md)
