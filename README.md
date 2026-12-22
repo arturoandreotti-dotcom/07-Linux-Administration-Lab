@@ -49,7 +49,7 @@ The project follows a structured approach based on realistic system administrati
 | [04 - Package Management](labs/04-package-management/README.md) | Software administration, dependency troubleshooting and system maintenance | Completed |
 | [05 - Processes and Resource Management](labs/05-processes-resource-management/README.md) | Process administration, scheduling and resource monitoring | Completed |
 | [06 - Services and Systemd](labs/06-services-systemd/README.md) | Service administration, dependencies, supervision and troubleshooting | Completed |
-| 07 - Linux Networking | Network configuration and troubleshooting | Planned |
+| [07 - Linux Networking](labs/07-linux-networking/README.md) | Network configuration, routing, DNS, sockets and connectivity troubleshooting | Completed |
 | 08 - SSH and Remote Administration | Secure remote access | Planned |
 | 09 - Storage and Filesystems | Partitioning, mounting and LVM | Planned |
 | 10 - Logs and Troubleshooting | System diagnostics and issue resolution | Planned |
@@ -68,7 +68,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-**In Progress — 7 of 13 labs completed (53.8%)**
+**In Progress — 8 of 13 labs completed (61.5%)**
 
 ## Portfolio
 
