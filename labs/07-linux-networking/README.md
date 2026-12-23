@@ -400,4 +400,5 @@ The exercises emphasized evidence-based troubleshooting, configuration verificat
 ## Navigation
 
 - [Previous Lab - Services and Systemd](../06-services-systemd/README.md)
+- [Next Lab - SSH and Remote Administration](../08-ssh-remote-administration/README.md)
 - [Project Overview](../../README.md)
