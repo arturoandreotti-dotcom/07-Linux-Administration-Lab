@@ -393,4 +393,5 @@ and rejected authentication attempts.
 ## Navigation
 
 - [Previous Lab - Linux Networking](../07-linux-networking/README.md)
+- [Next Lab - Storage and Filesystems](../09-storage-filesystems/README.md)
 - [Project Overview](../../README.md)
