@@ -366,4 +366,5 @@ demonstrated practical storage management and validation skills.
 ## Navigation
 
 - [Previous Lab - SSH and Remote Administration](../08-ssh-remote-administration/README.md)
+- [Next Lab - Logs and Troubleshooting](../10-logs-troubleshooting/README.md)
 - [Project Overview](../../README.md)
