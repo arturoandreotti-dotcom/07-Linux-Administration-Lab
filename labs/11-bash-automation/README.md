@@ -332,4 +332,5 @@ The final assessment demonstrated understanding of scripting fundamentals and th
 ## Navigation
 
 - [Previous Lab - Logs and Troubleshooting](../10-logs-troubleshooting/README.md)
+- [Next Lab - Security and Final Challenge](../12-security-final-challenge/README.md)
 - [Project Overview](../../README.md)
