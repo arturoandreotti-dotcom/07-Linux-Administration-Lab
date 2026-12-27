@@ -19,7 +19,7 @@ The project follows a structured approach based on realistic system administrati
 | Virtual Machine | Linux01 |
 | CPU | 2 vCPUs |
 | RAM | 3 GB |
-| Storage | 40 GB dynamically allocated |
+| Storage | 40 GB dynamically allocated system disk + 5 GB data disk |
 | Networking | NAT and Host-only |
 | Shell | Bash |
 
@@ -54,7 +54,7 @@ The project follows a structured approach based on realistic system administrati
 | [09 - Storage and Filesystems](labs/09-storage-filesystems/README.md) | Partitioning, mounting and LVM | Completed |
 | [10 - Logs and Troubleshooting](labs/10-logs-troubleshooting/README.md) | System diagnostics, log analysis and incident resolution | Completed |
 | [11 - Bash Automation](labs/11-bash-automation/README.md) | Bash scripting, health reporting and scheduled execution | Completed |
-| 12 - Security and Final Challenge | Hardening and integrated administration | Planned |
+| [12 - Security and Final Challenge](labs/12-security-final-challenge/README.md) | Hardening and integrated administration | Completed |
 
 ## Methodology
 
@@ -68,7 +68,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-**In Progress — 12 of 13 labs completed (92.3%)**
+**Completed — 13 of 13 labs completed (100%)**
 
 ## Portfolio
 
