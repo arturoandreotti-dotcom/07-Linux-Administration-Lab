@@ -487,4 +487,5 @@ to identify root causes and validate corrective actions.
 ## Navigation
 
 - [Previous Lab - Storage and Filesystems](../09-storage-filesystems/README.md)
+- [Next Lab - Bash Automation](../11-bash-automation/README.md)
 - [Project Overview](../../README.md)

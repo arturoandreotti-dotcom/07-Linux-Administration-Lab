@@ -53,7 +53,7 @@ The project follows a structured approach based on realistic system administrati
 | [08 - SSH and Remote Administration](labs/08-ssh-remote-administration/README.md) | SSH authentication, secure file transfer and remote access hardening | Completed |
 | [09 - Storage and Filesystems](labs/09-storage-filesystems/README.md) | Partitioning, mounting and LVM | Completed |
 | [10 - Logs and Troubleshooting](labs/10-logs-troubleshooting/README.md) | System diagnostics, log analysis and incident resolution | Completed |
-| 11 - Bash Automation | Administrative scripting | Planned |
+| [11 - Bash Automation](labs/11-bash-automation/README.md) | Bash scripting, health reporting and scheduled execution | Completed |
 | 12 - Security and Final Challenge | Hardening and integrated administration | Planned |
 
 ## Methodology
@@ -68,7 +68,7 @@ Git feature branches and pull requests are used to maintain a structured develop
 
 ## Project Status
 
-**In Progress — 11 of 13 labs completed (84.6%)**
+**In Progress — 12 of 13 labs completed (92.3%)**
 
 ## Portfolio
 
